@@ -1,0 +1,29 @@
+# OS files
+.DS_Store
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.venv-mac/
+venv/
+env/
+
+# Build outputs
+build/
+dist/
+*.spec
+
+# Logs and test/type caches
+*.log
+.pytest_cache/
+.mypy_cache/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Generated icon artifacts (source icon stays tracked)
+assets/icon.ico
+assets/icon.icns
+assets/icon.iconset/
